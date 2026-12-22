@@ -4,7 +4,7 @@
   color: #2e2f42;
 }
 
-.main-nav-link:hover:is(:hover, :focus, :active) {
+.main-nav-link:is(:hover, :focus) {
   color: #404bbf;
 }
 
