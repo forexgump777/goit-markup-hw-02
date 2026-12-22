@@ -1,0 +1,21 @@
+/* nav-style*/
+.main-nav {
+  font-weight: 500;
+  color: #2e2f42;
+}
+
+.main-nav-link:hover,
+.main-nav-link:focus,
+.main-nav-link:active {
+  color: #404bbf;
+}
+
+/* contacts style */
+.main-contacts-link {
+  color: #434455;
+}
+
+.main-contacts-link:hover,
+.main-contacts-link:focus {
+  color: #404bbf;
+}
